@@ -10,6 +10,10 @@ streamlit run app.py
 
 ---
 
+# DEPLOYMENT LINK :
+
+https://hiver-hiring-challenge-yashaswinikulshrestha.streamlit.app/
+
 ## Table of contents
 
 1. [Quickstart](#quickstart)
