@@ -1,8 +1,14 @@
 # Hiver AI Reply Suggestion Engine
 
+
+
 A generative-AI system that reads an incoming support email, drafts a suggested reply grounded in a corpus of past tickets and company policy, automatically fact-checks that draft against its own sources, and scores it on five dimensions with a validated composite accuracy metric.
 
 Built around three deliverables: **(1)** a dataset, **(2)** a RAG-based Gen-AI reply generator with a self-correcting hallucination guardrail, **(3)** an evaluation system whose metric is independently calibrated against hand-labeled examples, not just asserted to be correct.
+
+# DEPLOYMENT LINK :
+
+https://hiver-hiring-challenge-yashaswinikulshrestha.streamlit.app/
 
 ```
 streamlit run app.py
@@ -10,9 +16,7 @@ streamlit run app.py
 
 ---
 
-# DEPLOYMENT LINK :
 
-https://hiver-hiring-challenge-yashaswinikulshrestha.streamlit.app/
 
 ## Table of contents
 
