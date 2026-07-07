@@ -1,0 +1,1125 @@
+{
+  "meta": {
+    "n_sampled": 24,
+    "seed": 7,
+    "source": "data/emails_dataset.jsonl (held-out sample)"
+  },
+  "n": 24,
+  "overall_score": 0.935,
+  "median_score": 0.95,
+  "min_score": 0.5,
+  "max_score": 1.0,
+  "label_distribution": {
+    "excellent": 22,
+    "good": 1,
+    "poor": 1
+  },
+  "hallucination_verdict_distribution": {
+    "grounded": 20,
+    "risky": 3,
+    "hallucinated": 1
+  },
+  "hallucination_rate": 0.167,
+  "mean_semantic_similarity": 0.94,
+  "mean_score_by_category": {
+    "account_access": 0.986,
+    "billing_refund": 0.9,
+    "complaint_escalation": 0.967,
+    "feature_request": 0.91,
+    "general_inquiry": 0.955,
+    "shipping_order_status": 0.5,
+    "technical_bug": 0.96
+  },
+  "per_response": [
+    {
+      "email_id": "EM-0010",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.9727338552474976,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's concern about being double billed.",
+          "completeness": "All aspects of the customer's request are covered, including the ticket reference and the review process.",
+          "actionability": "The customer is informed that they will receive a follow-up within 24 business hours.",
+          "tone": "The tone is professional, empathetic, and concise."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the ticket number, charge amount, plan type, and refund policy.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0032",
+      "composite_score": 0.95,
+      "label": "excellent",
+      "semantic_similarity": 0.8522542119026184,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 4.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's issue with the app crashing.",
+          "completeness": "It covers the main issue but could mention checking for updates or other troubleshooting steps.",
+          "actionability": "The customer is clearly instructed on what to do next and what to provide if the issue persists.",
+          "tone": "The tone is professional and empathetic, acknowledging the customer's frustration."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the suggestion to uninstall and reinstall the app and the process for escalating the issue.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 0.95,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 0.8,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0037",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.9907354116439819,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the issue of being locked out of the account.",
+          "completeness": "All aspects of the customer's request are covered, including the password reset process and follow-up steps.",
+          "actionability": "The customer is clearly instructed on how to reset their password and what to do if they don't receive the email.",
+          "tone": "The tone is professional and empathetic, acknowledging the urgency of the situation."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the process for password reset and the validity period of the reset link.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0119",
+      "composite_score": 0.91,
+      "label": "excellent",
+      "semantic_similarity": 0.9526194334030151,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 4.0,
+        "actionability": 4.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's question about API rate limits.",
+          "completeness": "It covers the main question but does not mention any specific limits for the Elite or Enterprise plans.",
+          "actionability": "The customer is informed about the next steps regarding documentation and a sandbox key.",
+          "tone": "The tone is professional and friendly, making it appropriate for customer communication."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, specifically regarding the API rate limits for the Pro, Elite, and Enterprise plans.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 0.91,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 0.8,
+          "actionability": 0.8,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0067",
+      "composite_score": 0.91,
+      "label": "excellent",
+      "semantic_similarity": 0.7894378900527954,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 4.0,
+        "actionability": 4.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's request for dark mode.",
+          "completeness": "It covers the main question but could provide more detail on how feature requests are prioritized.",
+          "actionability": "The customer is advised to check the changelog for updates, but a more specific next step could enhance clarity.",
+          "tone": "The tone is professional and appreciative, making it empathetic and concise."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the logging of the feature request and the recommendation to check the changelog for updates.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 0.91,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 0.8,
+          "actionability": 0.8,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0021",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.961242139339447,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the specific error the customer is experiencing.",
+          "completeness": "All aspects of the customer's issue and potential solutions are covered.",
+          "actionability": "The customer is clearly instructed on what to do next and what to do if the issue persists.",
+          "tone": "The tone is professional and empathetic, acknowledging the customer's frustration."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the explanation of the error and the suggested troubleshooting steps.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0006",
+      "composite_score": 0.75,
+      "label": "good",
+      "semantic_similarity": 0.9795064926147461,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 0.75,
+        "reasoning": {
+          "relevance": "The reply directly addresses the refund request and the renewal issue.",
+          "completeness": "All aspects of the customer's request are covered, including the refund and auto-renewal.",
+          "actionability": "The customer is clearly informed about the refund process and what to do if it doesn't arrive.",
+          "tone": "The tone is professional, empathetic, and appropriately concise."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 0.75,
+        "verdict": "risky",
+        "unsupported_entities": [],
+        "unsupported_claims": [
+          "I've submitted a full refund of $59",
+          "You should see it back on your original payment method within 5-7 business days"
+        ],
+        "judge_reasoning": "The refund amount of $59 is not supported by the source material, which indicates the customer was charged $59 but does not confirm the refund amount. Additionally, while the policy states refunds should be processed within 5-7 business days, the specific claim about the refund being submitted is not verifiable from the source material.",
+        "passed": false
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 0.75,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 0.75
+        }
+      }
+    },
+    {
+      "email_id": "EM-0051",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.9926122426986694,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's request to add a seat.",
+          "completeness": "All aspects of the customer's inquiry are covered, including who can add the seat and the billing details.",
+          "actionability": "The customer is clearly informed about the next steps and options available.",
+          "tone": "The tone is professional and friendly, celebrating the new hire while providing necessary information."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the DRAFT REPLY are supported by the SOURCE MATERIAL, including the process for adding seats and the billing policy.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0027",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.9420727491378784,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the issue of the app being stuck on a loading screen.",
+          "completeness": "All aspects of the customer's problem and potential solutions are covered.",
+          "actionability": "The customer is clearly instructed on what steps to take next and what to do if those steps fail.",
+          "tone": "The tone is professional, empathetic, and appropriately concise."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the troubleshooting steps and the acknowledgment of the unusual behavior.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0097",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.8226230144500732,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's concern about the app's reliability.",
+          "completeness": "All aspects of the customer's request for a senior representative to reach out are covered.",
+          "actionability": "The customer is informed that a lead will contact them within a specific timeframe.",
+          "tone": "The tone is professional, empathetic, and appropriately concise."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the escalation to the customer success lead and the timeframe for follow-up.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0047",
+      "composite_score": 0.95,
+      "label": "excellent",
+      "semantic_similarity": 0.9423248767852783,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 4.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's inquiry about 2FA support.",
+          "completeness": "It covers the main question but could mention any specific steps for the security team.",
+          "actionability": "The customer is clearly informed about how to enable 2FA.",
+          "tone": "The tone is professional and friendly, making it appropriate for customer communication."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the availability of two-factor authentication on all plans and the process for enabling it.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 0.95,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 0.8,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0044",
+      "composite_score": 0.95,
+      "label": "excellent",
+      "semantic_similarity": 0.9522294998168945,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 4.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's inquiry about two-factor authentication.",
+          "completeness": "The reply covers the main question but could include more details about the process for enabling it.",
+          "actionability": "The customer is clearly informed about the next steps to enable two-factor authentication.",
+          "tone": "The tone is professional and friendly, making it appropriate for customer communication."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the availability of two-factor authentication on all plans and the process for enabling it.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 0.95,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 0.8,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0096",
+      "composite_score": 0.9,
+      "label": "excellent",
+      "semantic_similarity": 0.9604952335357666,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 0.9,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's concern about the delay.",
+          "completeness": "All aspects of the customer's email are covered, including the ticket number and the escalation.",
+          "actionability": "The customer is informed that they will receive an update from a senior team member soon.",
+          "tone": "The tone is professional and empathetic, acknowledging the customer's frustration."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 0.9,
+        "verdict": "risky",
+        "unsupported_entities": [],
+        "unsupported_claims": [
+          "You will hear from a senior member of our team shortly with a concrete update."
+        ],
+        "judge_reasoning": "The claim about hearing from a senior member shortly lacks a specific timeframe and does not align with the established policy of a 4 business hour response for priority tickets, which is not confirmed in the source material for this specific case.",
+        "passed": false
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 0.9,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 0.9
+        }
+      }
+    },
+    {
+      "email_id": "EM-0026",
+      "composite_score": 0.902,
+      "label": "excellent",
+      "semantic_similarity": 0.9491825103759766,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 4.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 0.95,
+        "reasoning": {
+          "relevance": "The reply directly addresses the issue of the loading screen.",
+          "completeness": "It covers the main troubleshooting steps but could mention checking for updates or trying a different browser.",
+          "actionability": "The customer is clearly instructed on what to do next and what to provide if the issue persists.",
+          "tone": "The tone is professional and empathetic, acknowledging the customer's frustration."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 0.95,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "The DRAFT REPLY accurately reflects the customer's issue and provides appropriate troubleshooting steps without introducing any unsupported claims.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 0.95,
+        "groundedness_score": 0.95,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 0.8,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 0.95
+        }
+      }
+    },
+    {
+      "email_id": "EM-0007",
+      "composite_score": 0.95,
+      "label": "excellent",
+      "semantic_similarity": 0.9603209495544434,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 0.95,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's concern about being double billed.",
+          "completeness": "All aspects of the customer's request are covered, including the ticket reference and the potential for a refund.",
+          "actionability": "The customer is informed that they will receive a follow-up within 24 business hours.",
+          "tone": "The tone is professional and empathetic, showing a commitment to resolving the issue."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 0.95,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "The DRAFT REPLY accurately reflects the customer's request and the policy regarding billing errors, with no unsupported claims present.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 0.95,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 0.95
+        }
+      }
+    },
+    {
+      "email_id": "EM-0074",
+      "composite_score": 0.91,
+      "label": "excellent",
+      "semantic_similarity": 0.9415404200553894,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 4.0,
+        "actionability": 4.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's question about automations.",
+          "completeness": "It covers the main question but does not explicitly mention the lack of a feature for reassigning after 14 days.",
+          "actionability": "The customer is informed about the next steps they can take regarding managing stale conversations.",
+          "tone": "The tone is professional and empathetic, providing a helpful response."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, accurately reflecting the current capabilities and limitations of the Hiver Mobile App regarding automation features.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 0.91,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 0.8,
+          "actionability": 0.8,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0099",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.9414911270141602,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's concern about unreliability and the request for a senior contact.",
+          "completeness": "All aspects of the customer's email are covered, including the escalation and the promise of follow-up.",
+          "actionability": "The customer is clearly informed that they will be contacted within a specific timeframe.",
+          "tone": "The tone is professional, empathetic, and appropriately concise."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the escalation to the customer success lead and the timeframe for contact.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0066",
+      "composite_score": 0.5,
+      "label": "poor",
+      "semantic_similarity": 0.9969314336776733,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 0.5,
+        "reasoning": {
+          "relevance": "The reply directly addresses the issue of receiving the wrong item.",
+          "completeness": "All aspects of the customer's concern are covered, including the replacement and handling of the incorrect item.",
+          "actionability": "The customer is informed about the next steps regarding the replacement and tracking details.",
+          "tone": "The tone is professional and empathetic, acknowledging the mistake and reassuring the customer."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 0.5,
+        "verdict": "hallucinated",
+        "unsupported_entities": [],
+        "unsupported_claims": [
+          "I've flagged order #HV-39389 for a corrected replacement to be sent out"
+        ],
+        "judge_reasoning": "The DRAFT REPLY incorrectly states that order #HV-39389 has been flagged for a replacement, while the SOURCE MATERIAL indicates that the customer received the wrong item for that order and does not confirm any action taken regarding it.",
+        "passed": false
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 0.5,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 0.5
+        }
+      }
+    },
+    {
+      "email_id": "EM-0113",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.9772217273712158,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly answers the customer's question about the free trial.",
+          "completeness": "It addresses both parts of the customer's inquiry regarding the trial and credit card requirement.",
+          "actionability": "The customer knows they can reach out for assistance during the trial.",
+          "tone": "The tone is professional and friendly, making it approachable."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the details about the free trial and the absence of a credit card requirement.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0049",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.9927224516868591,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's request to add a seat.",
+          "completeness": "All aspects of the customer's inquiry are covered, including who can add the seat and the billing details.",
+          "actionability": "The customer is clearly informed about the next steps and options available.",
+          "tone": "The tone is professional and friendly, celebrating the new hire while providing necessary information."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the process for adding seats and the billing policy.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0005",
+      "composite_score": 0.9,
+      "label": "excellent",
+      "semantic_similarity": 0.9591912031173706,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 0.9,
+        "reasoning": {
+          "relevance": "The reply directly addresses the refund request.",
+          "completeness": "All aspects of the customer's request are covered, including the refund and auto-renewal.",
+          "actionability": "The customer is clearly informed about the refund process and what to do if it doesn't arrive.",
+          "tone": "The tone is professional and empathetic, acknowledging the customer's issue."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 0.9,
+        "verdict": "risky",
+        "unsupported_entities": [],
+        "unsupported_claims": [
+          "I've checked your order #HV-70217",
+          "I've submitted a full refund of $29"
+        ],
+        "judge_reasoning": "The order reference #HV-70217 is not verified in the source material, and while the refund amount of $29 aligns with the customer's request, the confirmation of the refund submission lacks direct support from the source material.",
+        "passed": false
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 0.9,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 0.9
+        }
+      }
+    },
+    {
+      "email_id": "EM-0046",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.9347522258758545,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's inquiry about two-factor authentication.",
+          "completeness": "All aspects of the customer's request are covered, including enabling it account-wide.",
+          "actionability": "The customer is clearly instructed on how to enable two-factor authentication.",
+          "tone": "The tone is professional and friendly, making it appropriate for customer support."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, confirming the availability of two-factor authentication and the process to enable it.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0022",
+      "composite_score": 0.95,
+      "label": "excellent",
+      "semantic_similarity": 0.905631422996521,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 4.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the specific error mentioned by the customer.",
+          "completeness": "It covers the main issue but could briefly mention the ticket number for context.",
+          "actionability": "The customer is clearly instructed on what to do next and what to expect if the issue persists.",
+          "tone": "The tone is professional and empathetic, acknowledging the customer's issue."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the draft reply are supported by the source material, including the explanation of the error and the suggested troubleshooting steps.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 0.95,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 0.8,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    },
+    {
+      "email_id": "EM-0053",
+      "composite_score": 1.0,
+      "label": "excellent",
+      "semantic_similarity": 0.8960343599319458,
+      "rubric": {
+        "relevance": 5.0,
+        "completeness": 5.0,
+        "actionability": 5.0,
+        "tone": 5.0,
+        "groundedness": 1.0,
+        "reasoning": {
+          "relevance": "The reply directly addresses the customer's request to add a seat.",
+          "completeness": "All aspects of the customer's inquiry are covered, including who can make the change and the billing details.",
+          "actionability": "The customer is clearly informed about the next steps and options available.",
+          "tone": "The tone is professional and friendly, celebrating the new hire while providing clear information."
+        }
+      },
+      "hallucination": {
+        "groundedness_score": 1.0,
+        "verdict": "grounded",
+        "unsupported_entities": [],
+        "unsupported_claims": [],
+        "judge_reasoning": "All claims in the DRAFT REPLY are supported by the SOURCE MATERIAL, including the process for adding a seat and the billing details.",
+        "passed": true
+      },
+      "breakdown": {
+        "formula": "composite = groundedness_score x quality_score",
+        "quality_weights": {
+          "relevance": 0.35,
+          "completeness": 0.25,
+          "actionability": 0.2,
+          "tone": 0.2
+        },
+        "quality_score": 1.0,
+        "groundedness_score": 1.0,
+        "normalized_scores": {
+          "relevance": 1.0,
+          "completeness": 1.0,
+          "actionability": 1.0,
+          "tone": 1.0,
+          "groundedness": 1.0
+        }
+      }
+    }
+  ]
+}

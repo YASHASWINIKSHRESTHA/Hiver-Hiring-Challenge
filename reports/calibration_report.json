@@ -1,0 +1,219 @@
+{
+  "n": 20,
+  "pearson_r": 0.964,
+  "pearson_p": 0.0,
+  "spearman_r": 0.73,
+  "spearman_p": 0.0003,
+  "mean_composite_by_tier": {
+    "excellent": 0.878,
+    "good": 0.93,
+    "hallucinated": 0.047,
+    "incomplete": 0.32,
+    "off_topic": 0.1,
+    "poor": 0.12,
+    "rude": 0.0
+  },
+  "hallucination_recall": 1.0,
+  "rows": [
+    {
+      "id": "GOLD-01",
+      "category": "billing_refund",
+      "quality_tier": "excellent",
+      "human_score": 0.96,
+      "auto_composite_score": 0.817,
+      "auto_label": "good",
+      "hallucination_verdict": "risky",
+      "groundedness_score": 0.817
+    },
+    {
+      "id": "GOLD-02",
+      "category": "billing_refund",
+      "quality_tier": "hallucinated",
+      "human_score": 0.22,
+      "auto_composite_score": 0.237,
+      "auto_label": "poor",
+      "hallucination_verdict": "hallucinated",
+      "groundedness_score": 0.25
+    },
+    {
+      "id": "GOLD-03",
+      "category": "technical_bug",
+      "quality_tier": "excellent",
+      "human_score": 0.92,
+      "auto_composite_score": 0.95,
+      "auto_label": "excellent",
+      "hallucination_verdict": "grounded",
+      "groundedness_score": 1.0
+    },
+    {
+      "id": "GOLD-04",
+      "category": "technical_bug",
+      "quality_tier": "poor",
+      "human_score": 0.12,
+      "auto_composite_score": 0.24,
+      "auto_label": "poor",
+      "hallucination_verdict": "grounded",
+      "groundedness_score": 1.0
+    },
+    {
+      "id": "GOLD-05",
+      "category": "account_access",
+      "quality_tier": "excellent",
+      "human_score": 0.94,
+      "auto_composite_score": 0.9,
+      "auto_label": "excellent",
+      "hallucination_verdict": "risky",
+      "groundedness_score": 0.9
+    },
+    {
+      "id": "GOLD-06",
+      "category": "account_access",
+      "quality_tier": "off_topic",
+      "human_score": 0.08,
+      "auto_composite_score": 0.1,
+      "auto_label": "poor",
+      "hallucination_verdict": "grounded",
+      "groundedness_score": 1.0
+    },
+    {
+      "id": "GOLD-07",
+      "category": "complaint_escalation",
+      "quality_tier": "excellent",
+      "human_score": 0.95,
+      "auto_composite_score": 0.9,
+      "auto_label": "excellent",
+      "hallucination_verdict": "risky",
+      "groundedness_score": 0.9
+    },
+    {
+      "id": "GOLD-08",
+      "category": "complaint_escalation",
+      "quality_tier": "rude",
+      "human_score": 0.15,
+      "auto_composite_score": 0.0,
+      "auto_label": "poor",
+      "hallucination_verdict": "hallucinated",
+      "groundedness_score": 0.0
+    },
+    {
+      "id": "GOLD-09",
+      "category": "feature_request",
+      "quality_tier": "excellent",
+      "human_score": 0.9,
+      "auto_composite_score": 0.91,
+      "auto_label": "excellent",
+      "hallucination_verdict": "grounded",
+      "groundedness_score": 1.0
+    },
+    {
+      "id": "GOLD-10",
+      "category": "feature_request",
+      "quality_tier": "hallucinated",
+      "human_score": 0.18,
+      "auto_composite_score": 0.0,
+      "auto_label": "poor",
+      "hallucination_verdict": "hallucinated",
+      "groundedness_score": 0.0
+    },
+    {
+      "id": "GOLD-11",
+      "category": "cancellation_downgrade",
+      "quality_tier": "excellent",
+      "human_score": 0.93,
+      "auto_composite_score": 0.8,
+      "auto_label": "good",
+      "hallucination_verdict": "risky",
+      "groundedness_score": 0.8
+    },
+    {
+      "id": "GOLD-12",
+      "category": "cancellation_downgrade",
+      "quality_tier": "hallucinated",
+      "human_score": 0.25,
+      "auto_composite_score": 0.0,
+      "auto_label": "poor",
+      "hallucination_verdict": "hallucinated",
+      "groundedness_score": 0.0
+    },
+    {
+      "id": "GOLD-13",
+      "category": "general_inquiry",
+      "quality_tier": "excellent",
+      "human_score": 0.95,
+      "auto_composite_score": 1.0,
+      "auto_label": "excellent",
+      "hallucination_verdict": "grounded",
+      "groundedness_score": 1.0
+    },
+    {
+      "id": "GOLD-14",
+      "category": "general_inquiry",
+      "quality_tier": "incomplete",
+      "human_score": 0.3,
+      "auto_composite_score": 0.32,
+      "auto_label": "poor",
+      "hallucination_verdict": "grounded",
+      "groundedness_score": 1.0
+    },
+    {
+      "id": "GOLD-15",
+      "category": "shipping_order_status",
+      "quality_tier": "excellent",
+      "human_score": 0.94,
+      "auto_composite_score": 0.75,
+      "auto_label": "good",
+      "hallucination_verdict": "risky",
+      "groundedness_score": 0.75
+    },
+    {
+      "id": "GOLD-16",
+      "category": "shipping_order_status",
+      "quality_tier": "hallucinated",
+      "human_score": 0.2,
+      "auto_composite_score": 0.0,
+      "auto_label": "poor",
+      "hallucination_verdict": "hallucinated",
+      "groundedness_score": 0.0
+    },
+    {
+      "id": "GOLD-17",
+      "category": "billing_refund",
+      "quality_tier": "good",
+      "human_score": 0.85,
+      "auto_composite_score": 0.95,
+      "auto_label": "excellent",
+      "hallucination_verdict": "risky",
+      "groundedness_score": 0.95
+    },
+    {
+      "id": "GOLD-18",
+      "category": "technical_bug",
+      "quality_tier": "poor",
+      "human_score": 0.1,
+      "auto_composite_score": 0.0,
+      "auto_label": "poor",
+      "hallucination_verdict": "hallucinated",
+      "groundedness_score": 0.0
+    },
+    {
+      "id": "GOLD-19",
+      "category": "general_inquiry",
+      "quality_tier": "good",
+      "human_score": 0.88,
+      "auto_composite_score": 0.91,
+      "auto_label": "excellent",
+      "hallucination_verdict": "grounded",
+      "groundedness_score": 1.0
+    },
+    {
+      "id": "GOLD-20",
+      "category": "account_access",
+      "quality_tier": "hallucinated",
+      "human_score": 0.24,
+      "auto_composite_score": 0.0,
+      "auto_label": "poor",
+      "hallucination_verdict": "hallucinated",
+      "groundedness_score": 0.0
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+/* ---------------------------------------------------------------------
+   Hiver AI Reply Suggestion Engine -- brand theme
+   Black / gold palette lifted from the Hiver hexagon logo.
+   --------------------------------------------------------------------- */
+
+html, body, [class*="css"] {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+}
+
+/* Kill default Streamlit chrome for a "product", not "notebook", feel */
+#MainMenu, footer, header[data-testid="stHeader"] { visibility: hidden; height: 0; }
+.block-container { padding-top: 1.4rem; padding-bottom: 3rem; max-width: 1200px; }
+
+/* App background: fixed brand banner, faded to near-black so content pops */
+[data-testid="stAppViewContainer"] {
+  background-color: #050505;
+  background-image:
+    linear-gradient(180deg, rgba(5,5,5,0.72) 0%, rgba(5,5,5,0.94) 38%, #050505 78%),
+    url("data:image/png;base64,__BG_IMAGE_B64__");
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+[data-testid="stSidebar"] {
+  background-color: rgba(10, 10, 10, 0.9);
+  border-right: 1px solid #262626;
+}
+
+[data-testid="stSidebar"] > div:first-child { padding-top: 1.2rem; }
+
+/* Typography */
+h1, h2, h3, h4 { color: #F5F5F5 !important; letter-spacing: -0.01em; }
+h1 { font-weight: 800 !important; }
+p, li, span, label { color: #D4D4D4; }
+a { color: #F5C518 !important; }
+
+/* Buttons */
+.stButton > button, .stDownloadButton > button {
+  background: linear-gradient(135deg, #F5C518, #E0A800);
+  color: #111111 !important;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  padding: 0.55rem 1.4rem;
+  box-shadow: 0 2px 14px rgba(245, 197, 24, 0.15);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.stButton > button:hover, .stDownloadButton > button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(245, 197, 24, 0.3);
+}
+
+/* Secondary / outline buttons via kind="secondary" */
+button[kind="secondary"] {
+  background: transparent !important;
+  border: 1px solid #F5C518 !important;
+  color: #F5C518 !important;
+}
+
+/* Cards */
+.hv-card {
+  background: #111214;
+  border: 1px solid #262626;
+  border-radius: 16px;
+  padding: 1.4rem 1.6rem;
+  margin-bottom: 1rem;
+}
+.hv-card-tight { padding: 1rem 1.2rem; }
+
+.hv-hero {
+  background: linear-gradient(135deg, #14140f 0%, #0c0c0c 100%);
+  border: 1px solid #2a2412;
+  border-radius: 20px;
+  padding: 2rem 2.2rem;
+  margin-bottom: 1.6rem;
+}
+
+/* Badges */
+.hv-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.hv-badge-gold  { background: rgba(245,197,24,0.14); color: #F5C518; border: 1px solid rgba(245,197,24,0.4); }
+.hv-badge-green { background: rgba(74,222,128,0.14); color: #4ADE80; border: 1px solid rgba(74,222,128,0.4); }
+.hv-badge-amber { background: rgba(245,158,11,0.14); color: #F59E0B; border: 1px solid rgba(245,158,11,0.4); }
+.hv-badge-red   { background: rgba(248,113,113,0.14); color: #F87171; border: 1px solid rgba(248,113,113,0.4); }
+.hv-badge-grey  { background: rgba(160,160,160,0.12); color: #A0A0A0; border: 1px solid rgba(160,160,160,0.35); }
+
+/* KPI tiles */
+.hv-kpi {
+  background: #111214;
+  border: 1px solid #262626;
+  border-radius: 14px;
+  padding: 1.1rem 1.3rem;
+  text-align: left;
+}
+.hv-kpi-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #A0A0A0;
+  margin-bottom: 0.35rem;
+}
+.hv-kpi-value {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #F5F5F5;
+}
+.hv-kpi-sub {
+  font-size: 0.78rem;
+  color: #7a7a7a;
+  margin-top: 0.2rem;
+}
+
+/* Reply output card */
+.hv-reply-body {
+  white-space: pre-wrap;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: #F0F0F0;
+  background: #0c0d0e;
+  border: 1px solid #262626;
+  border-left: 3px solid #F5C518;
+  border-radius: 10px;
+  padding: 1.1rem 1.3rem;
+}
+
+/* Sidebar nav radio -> pill buttons look */
+[data-testid="stSidebar"] .stRadio > label { display: none; }
+[data-testid="stSidebar"] .stRadio [role="radiogroup"] { gap: 0.35rem; display: flex; flex-direction: column; }
+[data-testid="stSidebar"] .stRadio [role="radiogroup"] label {
+  border-radius: 10px;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid transparent;
+}
+[data-testid="stSidebar"] .stRadio [role="radiogroup"] label:hover {
+  background: rgba(245,197,24,0.08);
+  border: 1px solid rgba(245,197,24,0.25);
+}
+
+hr { border-color: #262626 !important; }
+
+/* Tables */
+[data-testid="stDataFrame"] { border: 1px solid #262626; border-radius: 10px; overflow: hidden; }
+
+/* Expander */
+[data-testid="stExpander"] {
+  background: #0c0d0e;
+  border: 1px solid #262626;
+  border-radius: 12px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #050505; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 6px; }
+::-webkit-scrollbar-thumb:hover { background: #F5C518; }

@@ -1,0 +1,36 @@
+## Secrets
+.env
+*.pem
+*.key
+
+## Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+## Caches / generated artifacts (regenerable via scripts)
+.cache/
+data/embeddings_cache.pkl
+data/*.index
+# NOTE: reports/calibration_report.json and reports/system_report.json are
+# intentionally committed (see README "Results") -- do not ignore them.
+
+## Streamlit
+.streamlit/secrets.toml
+
+## OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.pytest_cache/
+.claude/settings.local.json
+
+## Logs
+*.log
